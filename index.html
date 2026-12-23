@@ -1,290 +1,886 @@
-<!doctype html>
-<html lang="en">
-  <head>
-    <meta charset="utf-8" />
-    <meta content="width=device-width, initial-scale=1.0" name="viewport" />
-    <meta
-      name="google-site-verification"
-      content="ZCO5Xp9yZKYmMeqUFXkvLEfhCJ6RKtlf-8fht1WVRz0"
-    />
-    <title>Home : officialoachris</title>
-    <!-- Basic Meta Tags -->
-    <meta
-      name="description"
-      content="Christopher Abuenyi Odoom is a Web Developer and UI/UX Designer who creates clean, responsive websites and intuitive digital experiences. He also provides administrative, data, and technical support to help businesses stay organized, manage information, and resolve everyday technology challenges."
-    />
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>officialoachris</title>
+  <meta name="description" content="Personal portfolio of O. A. Chris (Odoom Abuenyi Christopher) — Independent Digital Creative, Front-End Web Developer & UI Designer based in Ghana, West Africa." />
 
-    <!-- Open Graph (Facebook, LinkedIn, WhatsApp) -->
-    <meta
-      property="og:title"
-      content="Christopher Abuenyi Odoom | Web Developer & UI/UX Designer"
-    />
-    <meta
-      property="og:description"
-      content="Christopher Abuenyi Odoom is a Web Developer and UI/UX Designer who creates clean, responsive websites and intuitive digital experiences. He also provides administrative, data, and technical support to help businesses stay organized, manage information, and resolve everyday technology challenges."
-    />
-    <meta property="og:image" content="https://github.com/oachristhedev.png" />
-    <meta property="og:url" content="https://officialoachris.netlify.app/" />
-    <meta property="og:type" content="website" />
+      <!-- Favicons -->
+    <link href="./src/img/logo.png" rel="icon" />
 
-    <!-- Twitter Card (Twitter/X) -->
-    <meta name="twitter:card" content="summary_large_image" />
-    <meta
-      name="twitter:title"
-      content="Christopher Abuenyi Odoom | Front-End Developer & UI Designer"
-    />
-    <meta
-      name="twitter:description"
-      content="Christopher Abuenyi Odoom is a Web Developer and UI/UX Designer who creates clean, responsive websites and intuitive digital experiences. He also provides administrative, data, and technical support to help businesses stay organized, manage information, and resolve everyday technology challenges."
-    />
-    <meta
-      name="twitter:image"
-      content="https://officialoachris.netlify.app/assets/img/profile/OAC-Photo-RGB.jpg"
-    />
+  <!-- Google Fonts: Barlow Condensed, DM Sans, DM Mono -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@400;600;700;800&family=DM+Mono:wght@400;500&family=DM+Sans:wght@400;500;700&display=swap" rel="stylesheet" />
 
-    <!-- Favicons -->
-    <link href="assets/img/OAC_Black_Circle.png" rel="icon" />
+  <!-- Tailwind CSS -->
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: {
+            accent: '#E09F7D',       // Warm Peach / Terracotta
+            accentHover: '#D18E6A',  // Darker Terracotta hover
+            slateNavy: '#4E6881',    // Dusty Slate Navy
+            olive: '#7A8B5C',        // Foliage Olive
+            canvas: '#000000',       // Pure Black
+            surface: '#0D0F12',      // Elevated Dark Surface
+            ink: '#F4F1EC',          // Warm Off-White
+            slateText: '#9A9893',    // Muted Warm Grey
+            hairline: '#222222',     // Hairline borders
+          },
+          fontFamily: {
+            display: ['"Barlow Condensed"', 'sans-serif'],
+            sans: ['"DM Sans"', 'sans-serif'],
+            mono: ['"DM Mono"', 'monospace'],
+          },
+        },
+      },
+    };
+  </script>
 
-    <!-- Fonts -->
-    <link href="https://fonts.googleapis.com" rel="preconnect" />
-    <link href="https://fonts.gstatic.com" rel="preconnect" crossorigin />
-    <link
-      href="https://fonts.googleapis.com/css2?family=Roboto:ital,wght@0,100;0,300;0,400;0,500;0,700;0,900;1,100;1,300;1,400;1,500;1,700;1,900&family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&family=Raleway:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap"
-      rel="stylesheet"
-    />
+  <style>
+    :root {
+      --bg: #000000;
+      --surface: #0D0F12;
+      --fg: #F4F1EC;
+      --accent: #E09F7D;
+      --secondary: #4E6881;
+      --olive: #7A8B5C;
+      --muted: #9A9893;
+      --line: #222222;
+    }
 
-    <!-- Vendor CSS Files -->
-    <link
-      href="assets/vendor/bootstrap/css/bootstrap.min.css"
-      rel="stylesheet"
-    />
-    <link
-      href="assets/vendor/bootstrap-icons/bootstrap-icons.css"
-      rel="stylesheet"
-    />
-    <link href="assets/vendor/aos/aos.css" rel="stylesheet" />
-    <link href="assets/vendor/swiper/swiper-bundle.min.css" rel="stylesheet" />
-    <link
-      href="assets/vendor/glightbox/css/glightbox.min.css"
-      rel="stylesheet"
-    />
+    html, body {
+      background-color: var(--bg);
+      color: var(--fg);
+      font-family: 'DM Sans', sans-serif;
+      overflow-x: hidden;
+      -webkit-font-smoothing: antialiased;
+      -moz-osx-font-smoothing: grayscale;
+    }
 
-    <!-- Main CSS File -->
-    <link href="assets/css/main.css" rel="stylesheet" />
+    ::selection {
+      background-color: var(--accent);
+      color: #000000;
+    }
 
-    <!-- Scripts -->
-    <script type="application/ld+json">
-      {
-        "@context": "https://schema.org",
-        "@type": "Person",
-        "name": "Christopher Abuenyi Odoom",
-        "alternateName": "officialoachris",
-        "jobTitle": "Web Developer and UI/UX Designer",
-        "url": "https://officialoachris.netlify.app",
-        "image": "https://github.com/oachristhedev.png",
-        "sameAs": [
-          "https://www.linkedin.com/in/oachristhedev",
-          "https://github.com/oachristhedev"
-        ],
-        "description": "Christopher Abuenyi Odoom is a Web Developer and UI/UX Designer who creates clean, responsive websites and intuitive digital experiences. He also provides administrative, data, and technical support to help businesses stay organized, manage information, and resolve everyday technology challenges."
+    /* Hero oversized condensed wordmark */
+    .hero-wordmark {
+      font-family: 'Barlow Condensed', sans-serif;
+      font-weight: 800;
+      font-size: clamp(4.5rem, 15.5vw, 15rem);
+      line-height: 0.85;
+      letter-spacing: -0.02em;
+      text-transform: uppercase;
+      color: var(--fg);
+      white-space: nowrap;
+    }
+
+    /* Signature rotated terracotta diamond behind hero wordmark */
+    .hero-diamond {
+      width: clamp(5.5rem, 13vw, 12.5rem);
+      height: clamp(5.5rem, 13vw, 12.5rem);
+      background-color: var(--accent);
+      transform: translate(-50%, -50%) rotate(45deg);
+      pointer-events: none;
+      transition: transform 0.8s cubic-bezier(0.22, 1, 0.36, 1), opacity 0.6s ease;
+    }
+
+    .hero-lockup:hover .hero-diamond {
+      transform: translate(-50%, -50%) rotate(45deg) scale(1.06);
+    }
+
+    /* Editorial placeholder frames & corner crop marks */
+    .placeholder-frame {
+      position: relative;
+      background-color: var(--surface);
+      border: 1px solid var(--line);
+    }
+
+    .crop-mark {
+      position: absolute;
+      width: 10px;
+      height: 10px;
+      pointer-events: none;
+      border-color: var(--accent);
+    }
+    .crop-tl { top: -1px; left: -1px; border-top: 1.5px solid; border-left: 1.5px solid; }
+    .crop-tr { top: -1px; right: -1px; border-top: 1.5px solid; border-right: 1.5px solid; }
+    .crop-bl { bottom: -1px; left: -1px; border-bottom: 1.5px solid; border-left: 1.5px solid; }
+    .crop-br { bottom: -1px; right: -1px; border-bottom: 1.5px solid; border-right: 1.5px solid; }
+
+    /* Portrait editorial blend */
+    .portrait-img {
+      object-fit: cover;
+      object-position: center 20%;
+      filter: contrast(1.06) saturate(0.88) brightness(0.92);
+      transition: transform 0.8s cubic-bezier(0.22, 1, 0.36, 1), filter 0.5s ease;
+    }
+    .portrait-frame:hover .portrait-img {
+      transform: scale(1.02);
+      filter: contrast(1.08) saturate(0.96) brightness(0.96);
+    }
+
+    /* Project hover transition */
+    .project-visual-inner {
+      transition: transform 0.6s cubic-bezier(0.22, 1, 0.36, 1), border-color 0.4s ease;
+    }
+    .project-row:hover .project-visual-inner {
+      transform: scale(1.025);
+    }
+    .project-row:hover .placeholder-frame {
+      border-color: rgba(224, 159, 125, 0.65);
+    }
+
+    /* Scroll reveal animations */
+    .reveal {
+      opacity: 0;
+      transform: translateY(24px);
+      transition: opacity 0.8s cubic-bezier(0.22, 1, 0.36, 1), transform 0.8s cubic-bezier(0.22, 1, 0.36, 1);
+    }
+    .reveal.is-visible {
+      opacity: 1;
+      transform: translateY(0);
+    }
+
+    /* Scroll indicator line pulse */
+    @keyframes scrollPulse {
+      0% { transform: translateY(-100%); }
+      100% { transform: translateY(100%); }
+    }
+    .scroll-line-anim {
+      animation: scrollPulse 2s cubic-bezier(0.65, 0, 0.35, 1) infinite;
+    }
+
+    /* Respect reduced-motion preferences */
+    @media (prefers-reduced-motion: reduce) {
+      .reveal {
+        opacity: 1;
+        transform: none;
+        transition: none;
       }
-    </script>
-  </head>
+      .scroll-line-anim {
+        animation: none;
+      }
+      .hero-diamond, .portrait-img, .project-visual-inner {
+        transition: none;
+      }
+      html {
+        scroll-behavior: auto;
+      }
+    }
+  </style>
+</head>
+<body class="bg-canvas text-ink antialiased selection:bg-accent selection:text-black">
 
-  <body class="index-page">
-    <header
-      id="header"
-      class="header d-flex align-items-center light-background sticky-top"
-    >
-      <div
-        class="container position-relative d-flex align-items-center justify-content-between"
+  <!-- ==================== STICKY HEADER / NAVIGATION ==================== -->
+  <header id="site-header" class="fixed top-0 left-0 right-0 z-50 border-b border-transparent transition-colors duration-300 bg-black/95">
+    <div class="w-full max-w-[1440px] mx-auto px-5 sm:px-8 lg:px-12 h-20 flex items-center justify-between">
+      <!-- Left: Wordmark with vertical terracotta slice accent -->
+      <a href="#top" class="relative inline-flex items-center group focus:outline-none focus-visible:ring-1 focus-visible:ring-accent" aria-label="O. A. Chris Home">
+        <span class="absolute left-[46%] top-1/2 -translate-x-1/2 -translate-y-1/2 w-[5px] h-7 bg-accent transition-transform duration-300 group-hover:scale-y-110" aria-hidden="true"></span>
+        <span class="relative z-10 font-display font-extrabold text-2xl sm:w-[50px] tracking-wide uppercase text-ink leading-none">
+          <img src="./src/img/logo_diamon.jpeg" alt="">
+        </span>
+      </a>
+
+      <!-- Right: Desktop Navigation -->
+      <nav aria-label="Primary Navigation" class="hidden md:flex items-center gap-8">
+        <a href="#about" class="font-mono text-xs tracking-[0.16em] uppercase text-slateText hover:text-ink transition-colors">
+          About
+        </a>
+        <a href="#work" class="font-mono text-xs tracking-[0.16em] uppercase text-slateText hover:text-ink transition-colors">
+          Work
+        </a>
+        <a href="#process" class="font-mono text-xs tracking-[0.16em] uppercase text-slateText hover:text-ink transition-colors">
+          Approach
+        </a>
+        <a href="#contact" class="font-mono text-xs tracking-[0.16em] uppercase text-slateText hover:text-ink transition-colors">
+          Contact
+        </a>
+        <a href="#contact" class="font-mono text-xs font-medium tracking-[0.14em] uppercase bg-accent text-black px-5 py-3 hover:bg-accentHover transition-colors focus:outline-none focus-visible:ring-2 focus-visible:ring-ink">
+          Get in Touch
+        </a>
+      </nav>
+
+      <!-- Mobile Menu Toggle -->
+      <button
+        id="mobile-menu-btn"
+        type="button"
+        aria-label="Toggle navigation menu"
+        aria-expanded="false"
+        aria-controls="mobile-menu"
+        class="md:hidden inline-flex items-center gap-2 font-mono text-xs tracking-[0.14em] uppercase text-ink border border-hairline px-3 py-2.5 hover:border-accent transition-colors focus:outline-none focus-visible:ring-1 focus-visible:ring-accent"
       >
-        <!-- <a href="index.html" class="logo d-flex align-items-center me-auto me-xl-0">
-      <img src="assets/img/" alt="">
-      <h1 class="sitename">FolioOne</h1> 
-    </a> -->
+        <span id="mobile-menu-label">Menu</span>
+        <span class="w-3.5 h-3.5 flex flex-col justify-center gap-1" aria-hidden="true">
+          <span class="block w-full h-[1.5px] bg-ink transition-transform duration-300" id="bar-1"></span>
+          <span class="block w-full h-[1.5px] bg-ink transition-transform duration-300" id="bar-2"></span>
+        </span>
+      </button>
+    </div>
 
-        <nav id="navmenu" class="navmenu">
-          <ul>
-            <li><a href="index.html" class="active">Home</a></li>
-            <li><a href="about.html">About Me</a></li>
-            <li><a href="resume.html">My Experience</a></li>
-            <li><a href="services.html">What I Offer</a></li>
-            <!-- <li><a href="portfolio.html">Explore</a></li> -->
-            <li><a href="contact.html">Get in Touch</a></li>
-          </ul>
-          <i class="mobile-nav-toggle d-xl-none bi bi-list"></i>
-        </nav>
+    <!-- Mobile Navigation Drawer -->
+    <div id="mobile-menu" class="md:hidden hidden border-t border-hairline bg-black">
+      <nav aria-label="Mobile Navigation" class="px-5 py-8 flex flex-col gap-6">
+        <a href="#about" class="mobile-nav-link font-display text-4xl font-bold uppercase tracking-wide text-ink hover:text-accent transition-colors">01 — About</a>
+        <a href="#work" class="mobile-nav-link font-display text-4xl font-bold uppercase tracking-wide text-ink hover:text-accent transition-colors">02 — Work</a>
+        <a href="#capabilities" class="mobile-nav-link font-display text-4xl font-bold uppercase tracking-wide text-ink hover:text-accent transition-colors">03 — Capabilities</a>
+        <a href="#process" class="mobile-nav-link font-display text-4xl font-bold uppercase tracking-wide text-ink hover:text-accent transition-colors">04 — Approach</a>
+        <a href="#contact" class="mobile-nav-link font-display text-4xl font-bold uppercase tracking-wide text-ink hover:text-accent transition-colors">05 — Contact</a>
+        <div class="pt-4 border-t border-hairline">
+          <a href="#contact" class="mobile-nav-link inline-block w-full text-center font-mono text-xs tracking-[0.16em] uppercase bg-accent text-black px-6 py-4 hover:bg-accentHover transition-colors font-medium">
+            Get in Touch
+          </a>
+        </div>
+      </nav>
+    </div>
+  </header>
 
-        <div class="header-social-links">
-          <a href="https://www.linkedin.com/in/oachristhedev/"
-            ><i class="bi bi-linkedin"></i
-          ></a>
-          <a href="https://github.com/officialoachris"
-            ><i class="bi bi-github"></i
-          ></a>
-          <a href="https://instagram.com/officialoachris"
-            ><i class="bi bi-instagram"></i
-          ></a>
-          <a href="https://x.com/officialoachris"
-            ><i class="bi bi-twitter-x"></i
-          ></a>
+  <main id="top">
+    <!-- ==================== HERO SECTION ==================== -->
+    <section aria-label="Hero" class="relative min-h-screen flex flex-col justify-between pt-24 sm:pt-28 pb-8 sm:pb-12 overflow-hidden">
+      <div class="w-full max-w-[1440px] mx-auto px-5 sm:px-8 lg:px-12 flex-1 flex flex-col justify-between">
+
+        <!-- Oversized Display Name + Centered Rotated Terracotta Diamond -->
+        <div class="hero-lockup relative w-full flex items-center justify-center pt-4 sm:pt-6 pb-4 sm:pb-6 select-none">
+          <div class="hero-diamond absolute left-1/2 top-1/2 z-0" aria-hidden="true"></div>
+          <h1 class="hero-wordmark relative z-10 text-ink text-center w-full">
+            O. A. CHRIS
+          </h1>
+        </div>
+
+        <!-- Framed Portrait Container with Graceful Fallback -->
+        <div class="relative w-full max-w-[960px] mx-auto flex-1 flex items-center justify-center my-4 sm:my-6">
+          <div class="portrait-frame relative w-full aspect-[16/10] sm:aspect-[16/9] md:h-[380px] lg:h-[440px] overflow-hidden border border-hairline bg-surface">
+            <!-- Corner crop marks -->
+            <span class="crop-mark crop-tl z-20" aria-hidden="true"></span>
+            <span class="crop-mark crop-tr z-20" aria-hidden="true"></span>
+            <span class="crop-mark crop-bl z-20" aria-hidden="true"></span>
+            <span class="crop-mark crop-br z-20" aria-hidden="true"></span>
+
+            <!-- Actual Portrait Image -->
+            <img
+              src="./src/img/IMG-20250901-WA0020.jpg"
+              alt="O. A. Chris — Odoom Abuenyi Christopher, Front-End Web Developer & UI Designer"
+              class="portrait-img w-full h-full"
+              onerror="this.onerror=null; this.src='https://placehold.co/1200x750/0D0F12/E09F7D?text=O.+A.+CHRIS';"
+            />
+
+            <!-- Subtle Editorial Color Wash / Vignette Overlay -->
+            <div class="absolute inset-0 bg-gradient-to-t from-black/80 via-black/15 to-transparent pointer-events-none z-10" aria-hidden="true"></div>
+            <div class="absolute inset-0 bg-slateNavy/15 mix-blend-multiply pointer-events-none z-10" aria-hidden="true"></div>
+
+            <!-- Subtle bottom metadata inside frame -->
+            <div class="absolute bottom-4 left-5 right-5 flex items-center justify-between font-mono text-[10px] tracking-[0.15em] uppercase text-ink/85 z-20">
+              <span class="inline-flex items-center gap-2">
+                <span class="w-1.5 h-1.5 rounded-full bg-olive inline-block" aria-hidden="true"></span>
+                AVAILABLE FOR PROJECTS
+              </span>
+              <span>KOFORIDUA // GHANA</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- Bottom Row: Title & Approach | Scroll Indicator | Location -->
+        <div class="grid grid-cols-1 md:grid-cols-3 gap-6 md:gap-4 items-end pt-6 sm:pt-8 border-t border-hairline">
+          <!-- Left -->
+          <div class="text-left">
+            <p class="font-mono text-[11px] tracking-[0.18em] uppercase text-accent mb-1">
+              Odoom Abuenyi Christopher
+            </p>
+            <p class="font-sans text-base sm:text-lg font-medium text-ink tracking-tight">
+              Front-End Web Developer &amp; UI Designer
+            </p>
+            <p class="font-sans text-sm text-slateText mt-1.5 max-w-md leading-relaxed">
+              I build clean, responsive websites and intuitive user interfaces that help businesses connect with their audience.
+            </p>
+            <p class="font-mono text-[10px] tracking-[0.2em] uppercase text-slateText/80 mt-3">
+              Design &middot; Code &middot; Ideas
+            </p>
+          </div>
+
+          <!-- Center: Scroll Indicator -->
+          <div class="hidden md:flex flex-col items-center justify-end gap-2">
+            <a href="#about" class="group flex flex-col items-center gap-2 focus:outline-none focus-visible:ring-1 focus-visible:ring-accent" aria-label="Scroll to About section">
+              <div class="w-[1px] h-10 bg-ink/20 overflow-hidden relative">
+                <div class="w-full h-full bg-accent scroll-line-anim"></div>
+              </div>
+              <span class="font-mono text-[10px] tracking-[0.22em] uppercase text-slateText group-hover:text-ink transition-colors">
+                Scroll
+              </span>
+            </a>
+          </div>
+
+          <!-- Right -->
+          <div class="md:text-right">
+            <p class="font-mono text-xs tracking-[0.16em] uppercase text-slateText">
+              Location
+            </p>
+            <p class="font-sans text-base sm:text-lg font-medium text-ink mt-0.5">
+              Ghana, West Africa
+            </p>
+          </div>
         </div>
       </div>
-    </header>
+    </section>
 
-    <main class="main">
-      <!-- Hero Section -->
-      <section id="hero" class="hero section">
-        <div class="container" data-aos="fade-up" data-aos-delay="100">
-          <div class="row gy-4 align-items-center">
-            <div class="col-lg-6 order-2 order-lg-1">
-              <div class="hero-content">
-                <p data-aos="fade-up" data-aos-delay="200" class="m-0">I am</p>
-                <br />
-                <h1 class="highlight">Odoom Abuenyi Christopher</h1>
-                <h2 data-aos="fade-up" data-aos-delay="300">
-                  A
-                  <span
-                    class="typed"
-                    data-typed-items="Web Developer, User Interface Designer - UI, User Experience Designer - UX, Administrative Support Specialist, Data Support Specialist, Technical Support Specialist"
-                  >
-                  </span>
-                </h2>
-                <p data-aos="fade-up" data-aos-delay="400">
-                  I build clean, responsive websites and intuitive user
-                  interfaces that help businesses connect with their audience. I
-                  combine design thinking with practical development skills to
-                  deliver clear, usable, and effective digital solutions.
-                </p>
+    <!-- ==================== 01 / ABOUT SECTION ==================== -->
+    <section id="about" class="py-24 sm:py-32 lg:py-40 border-t border-hairline">
+      <div class="w-full max-w-[1440px] mx-auto px-5 sm:px-8 lg:px-12">
+        <div class="grid grid-cols-1 lg:grid-cols-12 gap-12 lg:gap-16 items-start">
 
-                <div
-                  class="hero-actions"
-                  data-aos="fade-up"
-                  data-aos-delay="500"
-                >
-                  <a href="portfolio.html" class="btn btn-primary"
-                    >View My Work</a
-                  >
-                  <a href="contact.html" class="btn btn-outline"
-                    >Get In Touch</a
-                  >
+          <!-- Left Column -->
+          <div class="lg:col-span-5 reveal">
+            <p class="font-mono text-xs tracking-[0.2em] uppercase text-accent mb-5">
+              01 / ABOUT
+            </p>
+            <h2 class="font-display font-bold uppercase text-ink text-5xl sm:text-6xl lg:text-7xl leading-[0.92] tracking-tight">
+              DESIGN &amp; CODE
+            </h2>
+            <div class="w-12 h-[2px] bg-accent mt-8" aria-hidden="true"></div>
+          </div>
+
+          <!-- Right Column -->
+          <div class="lg:col-span-7 space-y-6 text-slateText text-base sm:text-lg leading-[1.75] reveal">
+            <p class="text-ink text-lg sm:text-xl leading-[1.65] font-normal">
+              I am <span class="text-ink font-medium">Odoom Abuenyi Christopher</span> (O. A. Chris / <span class="font-mono text-accent">officialoachris</span>), an independent digital creative working at the intersection of front-end web development and interface design.
+            </p>
+            <p>
+              Currently pursuing an <span class="text-ink">HND in Computer Network Management</span> at <span class="text-ink">Koforidua Technical University</span>, I combine design thinking with practical development skills to deliver clear, usable, and effective digital solutions.
+            </p>
+            <p>
+              My approach is rooted in clarity and restraint. Whether translating complex systems into approachable interfaces or engineering responsive front-end layouts, I solve problems through purposeful design and clean, maintainable code.
+            </p>
+
+            <!-- 3-column metadata strip -->
+            <div class="grid grid-cols-1 sm:grid-cols-3 gap-6 pt-8 mt-8 border-t border-hairline">
+              <div>
+                <p class="font-mono text-[11px] tracking-[0.18em] uppercase text-slateText mb-1.5">Location</p>
+                <p class="text-ink text-sm sm:text-base font-medium">Koforidua, Ghana</p>
+              </div>
+              <div>
+                <p class="font-mono text-[11px] tracking-[0.18em] uppercase text-slateText mb-1.5">Education</p>
+                <p class="text-ink text-sm sm:text-base font-medium">Koforidua Technical University</p>
+              </div>
+              <div>
+                <p class="font-mono text-[11px] tracking-[0.18em] uppercase text-slateText mb-1.5">Focus</p>
+                <p class="text-ink text-sm sm:text-base font-medium">Front-End &amp; UI Design</p>
+              </div>
+            </div>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== 02 / SELECTED PROJECTS (WORK) ==================== -->
+    <section id="work" class="py-24 sm:py-32 lg:py-40 border-t border-hairline">
+      <div class="w-full max-w-[1440px] mx-auto px-5 sm:px-8 lg:px-12">
+
+        <!-- Section Header -->
+        <div class="flex flex-col sm:flex-row sm:items-end justify-between gap-6 mb-16 sm:mb-20 reveal">
+          <div>
+            <p class="font-mono text-xs tracking-[0.2em] uppercase text-accent mb-4">
+              02 / WORK
+            </p>
+            <h2 class="font-display font-bold uppercase text-ink text-5xl sm:text-6xl lg:text-7xl leading-[0.92]">
+              SELECTED PROJECTS
+            </h2>
+          </div>
+          <p class="font-mono text-xs tracking-[0.16em] uppercase text-slateText">
+            03 ARCHIVED ENTRIES
+          </p>
+        </div>
+
+        <!-- Projects List -->
+        <div class="border-t border-hairline">
+
+          <!-- PROJECT 01 -->
+          <article class="project-row border-b border-hairline py-12 sm:py-16 lg:py-20 reveal">
+            <div class="grid grid-cols-1 lg:grid-cols-12 gap-8 lg:gap-12 items-center">
+              <div class="lg:col-span-7 overflow-hidden">
+                <!-- <div class="project-visual-inner placeholder-frame aspect-[16/10] w-full flex flex-col items-center justify-center p-6 text-center">
+                  <span class="crop-mark crop-tl" aria-hidden="true"></span>
+                  <span class="crop-mark crop-tr" aria-hidden="true"></span>
+                  <span class="crop-mark crop-bl" aria-hidden="true"></span>
+                  <span class="crop-mark crop-br" aria-hidden="true"></span>
+                  <p class="font-mono text-[11px] sm:text-xs tracking-[0.16em] uppercase text-ink mb-2">
+                    [ PROJECT 01 SCREENSHOT PLACEHOLDER ]
+                  </p>
+                  <p class="font-mono text-[10px] tracking-[0.14em] uppercase text-slateText">
+                    Ferrari SF90
+                  </p>
+                </div> -->
+              <img src="./src/img/ferrari_sf90/2024-Ferrari-SF90-XX-Stradale.png" alt="">
+              </div>
+
+              <div class="lg:col-span-5 flex flex-col justify-between h-full">
+                <div>
+                  <div class="flex items-center gap-4 mb-4">
+                    <span class="font-mono text-xs tracking-[0.18em] text-accent">01</span>
+                    <span class="h-[1px] w-6 bg-hairline" aria-hidden="true"></span>
+                    <span class="font-mono text-xs tracking-[0.14em] uppercase text-slateText">Front-End Development</span>
+                  </div>
+                  <h3 class="font-display font-bold uppercase text-ink text-3xl sm:text-4xl lg:text-[42px] leading-[0.98] mb-5">
+                    Ferrari SF90
+                  </h3>
+                  <p class="text-slateText text-sm sm:text-base leading-[1.7] mb-7">
+                    A premium automotive website showcasing the Ferrari SF90 through immersive visuals, an interactive gallery and model presentations.
+                  </p>
+                  <div class="flex flex-wrap gap-2 mb-8">
+                    <span class="font-mono text-[11px] tracking-[0.1em] uppercase text-slateText border border-slateNavy/50 bg-slateNavy/10 px-3 py-1.5">HTML</span>
+                    <span class="font-mono text-[11px] tracking-[0.1em] uppercase text-slateText border border-slateNavy/50 bg-slateNavy/10 px-3 py-1.5">CSS</span>
+                    <span class="font-mono text-[11px] tracking-[0.1em] uppercase text-slateText border border-slateNavy/50 bg-slateNavy/10 px-3 py-1.5">JavaScript</span>
+                  </div>
                 </div>
-                <div
-                  class="social-links"
-                  data-aos="fade-up"
-                  data-aos-delay="600"
-                >
-                  <a href="https://www.linkedin.com/in/oachristhedev/"
-                    ><i class="bi bi-linkedin"></i
-                  ></a>
-                  <a href="https://github.com/officialoachris"
-                    ><i class="bi bi-github"></i
-                  ></a>
-                  <a href="https://instagram.com/officialoachris"
-                    ><i class="bi bi-instagram"></i
-                  ></a>
-                  <a href="https://x.com/officialoachris"
-                    ><i class="bi bi-twitter-x"></i
-                  ></a>
+                <div class="pt-4 border-t border-hairline flex items-center justify-between">
+                  <span class="font-mono text-xs tracking-[0.12em] uppercase text-slateText">Personal Web Development Project</span>
+                  <span class="font-mono text-xs text-accent" aria-hidden="true">→</span>
                 </div>
               </div>
             </div>
-            <div class="col-lg-6 order-1 order-lg-2">
-              <div class="hero-image" data-aos="zoom-in" data-aos-delay="300">
-                <div class="image-wrapper">
-                  <img
-                    src="assets/img/profile/OAC-Photo-RGB.jpg"
-                    alt="Sarah Mitchell"
-                    class="img-fluid"
-                  />
-                  <div class="floating-elements">
-                    <div
-                      class="floating-card design"
-                      data-aos="fade-left"
-                      data-aos-delay="700"
-                    >
-                      <i class="bi bi-palette"></i>
-                      <span>Design</span>
-                    </div>
-                    <div
-                      class="floating-card code"
-                      data-aos="fade-right"
-                      data-aos-delay="800"
-                    >
-                      <i class="bi bi-code-slash"></i>
-                      <span>Code</span>
-                    </div>
-                    <div
-                      class="floating-card creativity"
-                      data-aos="fade-up"
-                      data-aos-delay="900"
-                    >
-                      <i class="bi bi-lightbulb"></i>
-                      <span>Ideas</span>
-                    </div>
+          </article>
+
+          <!-- PROJECT 02 -->
+          <article class="project-row border-b border-hairline py-12 sm:py-16 lg:py-20 reveal">
+            <div class="grid grid-cols-1 lg:grid-cols-12 gap-8 lg:gap-12 items-center">
+              <div class="lg:col-span-7 overflow-hidden">
+                <div class="project-visual-inner placeholder-frame aspect-[16/10] w-full flex flex-col items-center justify-center p-6 text-center">
+                  <span class="crop-mark crop-tl" aria-hidden="true"></span>
+                  <span class="crop-mark crop-tr" aria-hidden="true"></span>
+                  <span class="crop-mark crop-bl" aria-hidden="true"></span>
+                  <span class="crop-mark crop-br" aria-hidden="true"></span>
+                  <p class="font-mono text-[11px] sm:text-xs tracking-[0.16em] uppercase text-ink mb-2">
+                    [ PROJECT 02 SCREENSHOT PLACEHOLDER ]
+                  </p>
+                  <p class="font-mono text-[10px] tracking-[0.14em] uppercase text-slateText">
+                    UI Design Projects &amp; Explorations
+                  </p>
+                </div>
+              </div>
+
+              <div class="lg:col-span-5 flex flex-col justify-between h-full">
+                <div>
+                  <div class="flex items-center gap-4 mb-4">
+                    <span class="font-mono text-xs tracking-[0.18em] text-accent">02</span>
+                    <span class="h-[1px] w-6 bg-hairline" aria-hidden="true"></span>
+                    <span class="font-mono text-xs tracking-[0.14em] uppercase text-slateText">Interface Design</span>
+                  </div>
+                  <h3 class="font-display font-bold uppercase text-ink text-3xl sm:text-4xl lg:text-[42px] leading-[0.98] mb-5">
+                    UI Design Projects
+                  </h3>
+                  <p class="text-slateText text-sm sm:text-base leading-[1.7] mb-7">
+                    Showcase of selected interface designs, component explorations, and visual layouts.
+                  </p>
+                  <div class="flex flex-wrap gap-2 mb-8">
+                    <span class="font-mono text-[11px] tracking-[0.1em] uppercase text-slateText border border-slateNavy/50 bg-slateNavy/10 px-3 py-1.5">Figma</span>
+                    <span class="font-mono text-[11px] tracking-[0.1em] uppercase text-slateText border border-slateNavy/50 bg-slateNavy/10 px-3 py-1.5">Adobe XD</span>
+                    <span class="font-mono text-[11px] tracking-[0.1em] uppercase text-slateText border border-slateNavy/50 bg-slateNavy/10 px-3 py-1.5">Interface Design</span>
                   </div>
                 </div>
+                <div class="pt-4 border-t border-hairline flex items-center justify-between">
+                  <span class="font-mono text-xs tracking-[0.12em] uppercase text-slateText">Explorations &amp; Concepts</span>
+                  <span class="font-mono text-xs text-accent" aria-hidden="true">→</span>
+                </div>
+              </div>
+            </div>
+          </article>
+
+          <!-- PROJECT 03 -->
+          <article class="project-row border-b border-hairline py-12 sm:py-16 lg:py-20 reveal">
+            <div class="grid grid-cols-1 lg:grid-cols-12 gap-8 lg:gap-12 items-center">
+              <div class="lg:col-span-7 overflow-hidden">
+                <div class="project-visual-inner placeholder-frame aspect-[16/10] w-full flex flex-col items-center justify-center p-6 text-center">
+                  <span class="crop-mark crop-tl" aria-hidden="true"></span>
+                  <span class="crop-mark crop-tr" aria-hidden="true"></span>
+                  <span class="crop-mark crop-bl" aria-hidden="true"></span>
+                  <span class="crop-mark crop-br" aria-hidden="true"></span>
+                  <p class="font-mono text-[11px] sm:text-xs tracking-[0.16em] uppercase text-ink mb-2">
+                    [ PROJECT 03 SCREENSHOT PLACEHOLDER ]
+                  </p>
+                  <p class="font-mono text-[10px] tracking-[0.14em] uppercase text-slateText">
+                    Web Development Projects
+                  </p>
+                </div>
+              </div>
+
+              <div class="lg:col-span-5 flex flex-col justify-between h-full">
+                <div>
+                  <div class="flex items-center gap-4 mb-4">
+                    <span class="font-mono text-xs tracking-[0.18em] text-accent">03</span>
+                    <span class="h-[1px] w-6 bg-hairline" aria-hidden="true"></span>
+                    <span class="font-mono text-xs tracking-[0.14em] uppercase text-slateText">Front-End Development</span>
+                  </div>
+                  <h3 class="font-display font-bold uppercase text-ink text-3xl sm:text-4xl lg:text-[42px] leading-[0.98] mb-5">
+                    Web Development Projects
+                  </h3>
+                  <p class="text-slateText text-sm sm:text-base leading-[1.7] mb-7">
+                    Showcase of selected responsive websites and front-end builds.
+                  </p>
+                  <div class="flex flex-wrap gap-2 mb-8">
+                    <span class="font-mono text-[11px] tracking-[0.1em] uppercase text-slateText border border-slateNavy/50 bg-slateNavy/10 px-3 py-1.5">HTML</span>
+                    <span class="font-mono text-[11px] tracking-[0.1em] uppercase text-slateText border border-slateNavy/50 bg-slateNavy/10 px-3 py-1.5">CSS</span>
+                    <span class="font-mono text-[11px] tracking-[0.1em] uppercase text-slateText border border-slateNavy/50 bg-slateNavy/10 px-3 py-1.5">JavaScript</span>
+                    <span class="font-mono text-[11px] tracking-[0.1em] uppercase text-slateText border border-slateNavy/50 bg-slateNavy/10 px-3 py-1.5">Tailwind CSS</span>
+                    <span class="font-mono text-[11px] tracking-[0.1em] uppercase text-slateText border border-slateNavy/50 bg-slateNavy/10 px-3 py-1.5">Next.js</span>
+                  </div>
+                </div>
+                <div class="pt-4 border-t border-hairline flex items-center justify-between">
+                  <a href="https://officialoachris.netlify.app/" target="_blank" rel="noopener noreferrer" class="font-mono text-xs tracking-[0.12em] uppercase text-ink hover:text-accent transition-colors">
+                    View Live Portfolio (officialoachris.netlify.app)
+                  </a>
+                  <span class="font-mono text-xs text-accent" aria-hidden="true">↗</span>
+                </div>
+              </div>
+            </div>
+          </article>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== 03 / SKILLS & CAPABILITIES ==================== -->
+    <section id="capabilities" class="py-24 sm:py-32 lg:py-40 border-t border-hairline">
+      <div class="w-full max-w-[1440px] mx-auto px-5 sm:px-8 lg:px-12">
+
+        <div class="mb-16 sm:mb-20 reveal">
+          <p class="font-mono text-xs tracking-[0.2em] uppercase text-accent mb-4">
+            03 / CAPABILITIES
+          </p>
+          <h2 class="font-display font-bold uppercase text-ink text-5xl sm:text-6xl lg:text-7xl leading-[0.92]">
+            SKILLS &amp; TOOLS
+          </h2>
+        </div>
+
+        <div class="grid grid-cols-1 md:grid-cols-3 gap-12 lg:gap-16">
+          <!-- Development -->
+          <div class="border-t border-ink/30 pt-6 reveal">
+            <div class="flex items-center justify-between mb-6">
+              <h3 class="font-display font-bold uppercase text-2xl sm:text-3xl text-ink tracking-wide">
+                Development
+              </h3>
+              <span class="font-mono text-xs text-accent">01</span>
+            </div>
+            <ul class="divide-y divide-hairline">
+              <li class="py-3 font-sans text-base text-slateText hover:text-ink transition-colors">HTML</li>
+              <li class="py-3 font-sans text-base text-slateText hover:text-ink transition-colors">CSS</li>
+              <li class="py-3 font-sans text-base text-slateText hover:text-ink transition-colors">JavaScript</li>
+              <li class="py-3 font-sans text-base text-slateText hover:text-ink transition-colors">Bootstrap</li>
+              <li class="py-3 font-sans text-base text-slateText hover:text-ink transition-colors">Tailwind CSS</li>
+              <li class="py-3 font-sans text-base text-slateText hover:text-ink transition-colors">Next.js</li>
+            </ul>
+          </div>
+
+          <!-- Interface Design -->
+          <div class="border-t border-ink/30 pt-6 reveal">
+            <div class="flex items-center justify-between mb-6">
+              <h3 class="font-display font-bold uppercase text-2xl sm:text-3xl text-ink tracking-wide">
+                Interface Design
+              </h3>
+              <span class="font-mono text-xs text-accent">02</span>
+            </div>
+            <ul class="divide-y divide-hairline">
+              <li class="py-3 font-sans text-base text-slateText hover:text-ink transition-colors">Figma</li>
+              <li class="py-3 font-sans text-base text-slateText hover:text-ink transition-colors">Adobe XD</li>
+              <li class="py-3 font-sans text-base text-slateText hover:text-ink transition-colors">Responsive interface design</li>
+              <li class="py-3 font-sans text-base text-slateText hover:text-ink transition-colors">Layout &amp; visual composition</li>
+            </ul>
+          </div>
+
+          <!-- Tools -->
+          <div class="border-t border-ink/30 pt-6 reveal">
+            <div class="flex items-center justify-between mb-6">
+              <h3 class="font-display font-bold uppercase text-2xl sm:text-3xl text-ink tracking-wide">
+                Tools
+              </h3>
+              <span class="font-mono text-xs text-accent">03</span>
+            </div>
+            <ul class="divide-y divide-hairline">
+              <li class="py-3 font-sans text-base text-slateText hover:text-ink transition-colors">Visual Studio Code</li>
+              <li class="py-3 font-sans text-base text-slateText hover:text-ink transition-colors">Git</li>
+              <li class="py-3 font-sans text-base text-slateText hover:text-ink transition-colors">Microsoft Office</li>
+              <li class="py-3 font-sans text-base text-slateText hover:text-ink transition-colors">Google Workspace</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== 04 / WORKING APPROACH ==================== -->
+    <section id="process" class="py-24 sm:py-32 lg:py-40 border-t border-hairline">
+      <div class="w-full max-w-[1440px] mx-auto px-5 sm:px-8 lg:px-12">
+
+        <div class="grid grid-cols-1 lg:grid-cols-12 gap-8 mb-16 sm:mb-20 reveal">
+          <div class="lg:col-span-5">
+            <p class="font-mono text-xs tracking-[0.2em] uppercase text-accent mb-4">
+              04 / APPROACH
+            </p>
+            <h2 class="font-display font-bold uppercase text-ink text-5xl sm:text-6xl lg:text-7xl leading-[0.92]">
+              PROCESS
+            </h2>
+          </div>
+          <div class="lg:col-span-7 flex items-end">
+            <p class="text-slateText text-base sm:text-lg leading-relaxed max-w-xl">
+              A disciplined, five-stage workflow designed to keep ideas grounded in clarity, structure, and measurable execution.
+            </p>
+          </div>
+        </div>
+
+        <div class="border-t border-hairline">
+          <div class="grid grid-cols-1 md:grid-cols-12 gap-4 py-8 sm:py-10 border-b border-hairline items-baseline hover:bg-surface/60 transition-colors px-2 reveal">
+            <span class="md:col-span-2 font-mono text-sm tracking-[0.16em] text-accent">01</span>
+            <h3 class="md:col-span-4 font-display font-bold uppercase text-3xl sm:text-4xl text-ink">Discovery</h3>
+            <p class="md:col-span-6 text-slateText text-base sm:text-lg">Understanding the project and its objectives.</p>
+          </div>
+
+          <div class="grid grid-cols-1 md:grid-cols-12 gap-4 py-8 sm:py-10 border-b border-hairline items-baseline hover:bg-surface/60 transition-colors px-2 reveal">
+            <span class="md:col-span-2 font-mono text-sm tracking-[0.16em] text-accent">02</span>
+            <h3 class="md:col-span-4 font-display font-bold uppercase text-3xl sm:text-4xl text-ink">Planning</h3>
+            <p class="md:col-span-6 text-slateText text-base sm:text-lg">Establishing structure and design direction.</p>
+          </div>
+
+          <div class="grid grid-cols-1 md:grid-cols-12 gap-4 py-8 sm:py-10 border-b border-hairline items-baseline hover:bg-surface/60 transition-colors px-2 reveal">
+            <span class="md:col-span-2 font-mono text-sm tracking-[0.16em] text-accent">03</span>
+            <h3 class="md:col-span-4 font-display font-bold uppercase text-3xl sm:text-4xl text-ink">Design</h3>
+            <p class="md:col-span-6 text-slateText text-base sm:text-lg">Developing clean, intuitive interfaces.</p>
+          </div>
+
+          <div class="grid grid-cols-1 md:grid-cols-12 gap-4 py-8 sm:py-10 border-b border-hairline items-baseline hover:bg-surface/60 transition-colors px-2 reveal">
+            <span class="md:col-span-2 font-mono text-sm tracking-[0.16em] text-accent">04</span>
+            <h3 class="md:col-span-4 font-display font-bold uppercase text-3xl sm:text-4xl text-ink">Development</h3>
+            <p class="md:col-span-6 text-slateText text-base sm:text-lg">Building responsive and functional experiences.</p>
+          </div>
+
+          <div class="grid grid-cols-1 md:grid-cols-12 gap-4 py-8 sm:py-10 border-b border-hairline items-baseline hover:bg-surface/60 transition-colors px-2 reveal">
+            <span class="md:col-span-2 font-mono text-sm tracking-[0.16em] text-accent">05</span>
+            <h3 class="md:col-span-4 font-display font-bold uppercase text-3xl sm:text-4xl text-ink">Delivery</h3>
+            <p class="md:col-span-6 text-slateText text-base sm:text-lg">Testing, refining and delivering the final product.</p>
+          </div>
+        </div>
+
+      </div>
+    </section>
+
+    <!-- ==================== PERSONAL PHILOSOPHY STATEMENT ==================== -->
+    <section aria-label="Personal Philosophy" class="py-28 sm:py-36 lg:py-48 border-t border-hairline relative overflow-hidden">
+      <div class="w-full max-w-[1440px] mx-auto px-5 sm:px-8 lg:px-12 text-center reveal">
+        <div class="w-6 h-6 bg-accent rotate-45 mx-auto mb-10 sm:mb-12" aria-hidden="true"></div>
+        <h2 class="font-display font-extrabold uppercase tracking-tight leading-[0.9] text-[clamp(3.25rem,11vw,10.5rem)]">
+          <span class="block text-ink">MAKE IT USEFUL.</span>
+          <span class="block text-accent mt-2 sm:mt-0">MAKE IT MATTER.</span>
+        </h2>
+        <p class="font-mono text-xs tracking-[0.22em] uppercase text-slateText mt-10 sm:mt-12">
+          DESIGN PHILOSOPHY — O. A. CHRIS
+        </p>
+      </div>
+    </section>
+
+    <!-- ==================== 05 / CONTACT SECTION ==================== -->
+    <section id="contact" class="py-24 sm:py-32 lg:py-40 border-t border-hairline">
+      <div class="w-full max-w-[1440px] mx-auto px-5 sm:px-8 lg:px-12">
+
+        <div class="grid grid-cols-1 lg:grid-cols-12 gap-14 lg:gap-16 items-start">
+          <!-- Left: Invitation & CTA -->
+          <div class="lg:col-span-7 reveal">
+            <p class="font-mono text-xs tracking-[0.2em] uppercase text-accent mb-5">
+              05 / CONTACT
+            </p>
+            <h2 class="font-display font-bold uppercase text-ink text-5xl sm:text-6xl lg:text-7xl leading-[0.92] mb-8">
+              LET'S WORK<br />TOGETHER
+            </h2>
+            <p class="text-slateText text-base sm:text-lg leading-relaxed max-w-xl mb-10">
+              Open to thoughtful collaborations, front-end development projects, and interface design opportunities.
+            </p>
+            <div class="flex flex-wrap items-center gap-4">
+              <a
+                href="mailto:officialoachris@gmail.com"
+                class="inline-flex items-center gap-4 bg-accent text-black font-mono text-xs sm:text-sm font-medium tracking-[0.14em] uppercase px-8 py-4 hover:bg-accentHover transition-colors focus:outline-none focus-visible:ring-2 focus-visible:ring-ink"
+              >
+                <span>Send an Email</span>
+                <span aria-hidden="true">→</span>
+              </a>
+              <button
+                id="copy-email-btn"
+                type="button"
+                class="inline-flex items-center gap-3 border border-hairline bg-surface text-ink font-mono text-xs sm:text-sm tracking-[0.12em] uppercase px-6 py-4 hover:border-accent hover:text-accent transition-colors focus:outline-none focus-visible:ring-2 focus-visible:ring-accent"
+              >
+                <span id="copy-email-text">Copy Email</span>
+              </button>
+            </div>
+          </div>
+
+          <!-- Right: Contact Details -->
+          <div class="lg:col-span-5 w-full reveal">
+            <div class="border-t border-hairline divide-y divide-hairline">
+              <div class="py-5 flex flex-col sm:flex-row sm:items-center justify-between gap-1">
+                <span class="font-mono text-xs tracking-[0.16em] uppercase text-slateText">Primary Email</span>
+                <a href="mailto:officialoachris@gmail.com" class="font-mono text-sm text-ink hover:text-accent transition-colors">officialoachris@gmail.com</a>
+              </div>
+              <div class="py-5 flex flex-col sm:flex-row sm:items-center justify-between gap-1">
+                <span class="font-mono text-xs tracking-[0.16em] uppercase text-slateText">Secondary Email</span>
+                <a href="mailto:contactoachris@gmail.com" class="font-mono text-sm text-ink hover:text-accent transition-colors">contactoachris@gmail.com</a>
+              </div>
+              <div class="py-5 flex flex-col sm:flex-row sm:items-center justify-between gap-1">
+                <span class="font-mono text-xs tracking-[0.16em] uppercase text-slateText">Location</span>
+                <span class="font-mono text-sm text-ink">Ghana, West Africa</span>
+              </div>
+              <div class="py-5 flex flex-col sm:flex-row sm:items-center justify-between gap-1">
+                <span class="font-mono text-xs tracking-[0.16em] uppercase text-slateText">GitHub</span>
+                <a href="https://github.com/officialoachris" target="_blank" rel="noopener noreferrer" class="font-mono text-sm text-slateText hover:text-accent transition-colors">github.com/officialoachris ↗</a>
+              </div>
+              <div class="py-5 flex flex-col sm:flex-row sm:items-center justify-between gap-1">
+                <span class="font-mono text-xs tracking-[0.16em] uppercase text-slateText">LinkedIn</span>
+                <a href="https://www.linkedin.com/in/oa-chris/" target="_blank" rel="noopener noreferrer" class="font-mono text-sm text-slateText hover:text-accent transition-colors">linkedin.com/in/oa-chris ↗</a>
+              </div>
+              <div class="py-5 flex flex-col sm:flex-row sm:items-center justify-between gap-1">
+                <span class="font-mono text-xs tracking-[0.16em] uppercase text-slateText">Portfolio</span>
+                <a href="https://officialoachris.netlify.app/" target="_blank" rel="noopener noreferrer" class="font-mono text-sm text-ink hover:text-accent transition-colors">officialoachris.netlify.app ↗</a>
               </div>
             </div>
           </div>
         </div>
-      </section>
-      <!-- /Hero Section -->
-    </main>
 
-    <!-- Footer Section -->
-    <footer id="footer" class="footer">
-      <div class="container">
-        <div class="copyright text-center">
-          <p>
-            © <span>Copyright</span>
-            <strong class="px-1 sitename highlight">officialoachris</strong>
-            <span>All Rights Reserved<br /></span>
-          </p>
-        </div>
-        <!-- Footer Socials -->
-        <div class="social-links d-flex justify-content-center">
-          <a href="https://github.com/oachristhedev"
-            ><i class="bi bi-github"></i
-          ></a>
-          <a href="https://instagram.com/officialoachris"
-            ><i class="bi bi-instagram"></i
-          ></a>
-          <a href="https://www.linkedin.com/in/oachristhedev/"
-            ><i class="bi bi-linkedin"></i
-          ></a>
-          <a href="https://x.com/officialoachris"
-            ><i class="bi bi-twitter-x"></i
-          ></a>
-        </div>
       </div>
-    </footer>
+    </section>
+  </main>
 
-    <!-- Scroll Top -->
-    <a
-      href="#"
-      id="scroll-top"
-      class="scroll-top d-flex align-items-center justify-content-center"
-      ><i class="bi bi-arrow-up-short"></i
-    ></a>
+  <!-- ==================== MINIMAL FOOTER ==================== -->
+  <footer class="border-t border-hairline py-8 sm:py-10 bg-black">
+    <div class="w-full max-w-[1440px] mx-auto px-5 sm:px-8 lg:px-12 flex flex-col sm:flex-row items-center justify-between gap-4">
+      <p class="font-mono text-xs tracking-[0.14em] uppercase text-slateText">
+        &copy; 2026 officialoachris 
+        <!-- All Rights Reserved -->
+      </p>
 
-    <!-- Preloader -->
-    <div id="preloader"></div>
+      <b>
+        DESIGNED WITH INTENTION, BUILT WITH PURPOSE.
+      </b>
+      <a
+        href="#top"
+        class="font-mono text-xs tracking-[0.14em] uppercase text-slateText hover:text-accent transition-colors inline-flex items-center gap-2 focus:outline-none focus-visible:ring-1 focus-visible:ring-accent"
+      >
+        <span>Back to top</span>
+        <span aria-hidden="true">↑</span>
+      </a>
+    </div>
+  </footer>
 
-    <!-- Vendor JS Files -->
-    <script src="assets/vendor/bootstrap/js/bootstrap.bundle.min.js"></script>
-    <script src="assets/vendor/php-email-form/validate.js"></script>
-    <script src="assets/vendor/aos/aos.js"></script>
-    <script src="assets/vendor/typed.js/typed.umd.js"></script>
-    <script src="assets/vendor/waypoints/noframework.waypoints.js"></script>
-    <script src="assets/vendor/purecounter/purecounter_vanilla.js"></script>
-    <script src="assets/vendor/swiper/swiper-bundle.min.js"></script>
-    <script src="assets/vendor/imagesloaded/imagesloaded.pkgd.min.js"></script>
-    <script src="assets/vendor/isotope-layout/isotope.pkgd.min.js"></script>
-    <script src="assets/vendor/glightbox/js/glightbox.min.js"></script>
+  <!-- ==================== JAVASCRIPT (ALL CONSOLIDATED) ==================== -->
+  <script>
+    (function () {
+      'use strict';
 
-    <!-- Main JS File -->
-    <script src="assets/js/main.js"></script>
-  </body>
+      // 1. Sticky header border transition on scroll
+      const header = document.getElementById('site-header');
+      const handleScrollHeader = () => {
+        if (window.scrollY > 24) {
+          header.classList.add('border-hairline');
+          header.classList.remove('border-transparent');
+        } else {
+          header.classList.remove('border-hairline');
+          header.classList.add('border-transparent');
+        }
+      };
+      window.addEventListener('scroll', handleScrollHeader, { passive: true });
+      handleScrollHeader();
+
+      // 2. Accessible mobile navigation drawer toggle
+      const menuBtn = document.getElementById('mobile-menu-btn');
+      const mobileMenu = document.getElementById('mobile-menu');
+      const menuLabel = document.getElementById('mobile-menu-label');
+      const bar1 = document.getElementById('bar-1');
+      const bar2 = document.getElementById('bar-2');
+      const mobileLinks = document.querySelectorAll('.mobile-nav-link');
+
+      const toggleMenu = (forceClose = false) => {
+        const isOpen = forceClose ? false : mobileMenu.classList.contains('hidden');
+        mobileMenu.classList.toggle('hidden', !isOpen);
+        menuBtn.setAttribute('aria-expanded', String(isOpen));
+        menuLabel.textContent = isOpen ? 'Close' : 'Menu';
+
+        if (isOpen) {
+          bar1.style.transform = 'translateY(3px) rotate(45deg)';
+          bar2.style.transform = 'translateY(-3px) rotate(-45deg)';
+        } else {
+          bar1.style.transform = '';
+          bar2.style.transform = '';
+        }
+      };
+
+      if (menuBtn && mobileMenu) {
+        menuBtn.addEventListener('click', () => toggleMenu(false));
+        mobileLinks.forEach((link) => {
+          link.addEventListener('click', () => toggleMenu(true));
+        });
+
+        document.addEventListener('keydown', (e) => {
+          if (e.key === 'Escape' && !mobileMenu.classList.contains('hidden')) {
+            toggleMenu(true);
+            menuBtn.focus();
+          }
+        });
+      }
+
+      // 3. IntersectionObserver for scroll-triggered section reveals
+      const prefersReducedMotion = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+      const revealElements = document.querySelectorAll('.reveal');
+
+      if (prefersReducedMotion || !('IntersectionObserver' in window)) {
+        revealElements.forEach((el) => el.classList.add('is-visible'));
+      } else {
+        const observer = new IntersectionObserver(
+          (entries, obs) => {
+            entries.forEach((entry) => {
+              if (entry.isIntersecting) {
+                entry.target.classList.add('is-visible');
+                obs.unobserve(entry.target);
+              }
+            });
+          },
+          { threshold: 0.12, rootMargin: '0px 0px -40px 0px' }
+        );
+
+        revealElements.forEach((el) => observer.observe(el));
+      }
+
+      // 4. Copy email button with visual confirmation (iframe-safe execCommand fallback)
+      const copyBtn = document.getElementById('copy-email-btn');
+      const copyText = document.getElementById('copy-email-text');
+      const primaryEmail = 'officialoachris@gmail.com';
+
+      if (copyBtn && copyText) {
+        copyBtn.addEventListener('click', () => {
+          const tempInput = document.createElement('textarea');
+          tempInput.value = primaryEmail;
+          tempInput.setAttribute('readonly', '');
+          tempInput.style.position = 'absolute';
+          tempInput.style.left = '-9999px';
+          document.body.appendChild(tempInput);
+          tempInput.select();
+
+          try {
+            document.execCommand('copy');
+            copyText.textContent = 'Copied!';
+            copyBtn.classList.add('border-olive', 'text-olive');
+            setTimeout(() => {
+              copyText.textContent = 'Copy Email';
+              copyBtn.classList.remove('border-olive', 'text-olive');
+            }, 2200);
+          } catch (err) {
+            copyText.textContent = 'Select Email Below';
+            setTimeout(() => {
+              copyText.textContent = 'Copy Email';
+            }, 2200);
+          } finally {
+            document.body.removeChild(tempInput);
+          }
+        });
+      }
+    })();
+  </script>
+</body>
 </html>
